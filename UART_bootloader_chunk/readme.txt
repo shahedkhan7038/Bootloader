@@ -2,6 +2,7 @@ Note :
 1.  This project is same as UART_bootloader only change is that while data transfer we will transfer 8-byte (customizable so that data can be transferred fast) then acknowledgment, not byte by byte like previous project (UART_bootloader)
 2.  If you want acknowledgement to be after 8,16,32 byte then change it in bootloader code as well as Firmware flashing utility (upload_firmware_crc_chunk.c)
 3.  It is advised to use this because data transfer will be fast
+4.  For the first time bootloader code needs to be flashed through ST-Link/Debugger
 -------------------------------------------------------------------------------------------------------------------------
                                     STEPS FOR COMPILATION
 
@@ -19,7 +20,7 @@ Note :
     ✅ CRC (bootloader style) = 0xC1DA
     📦 Output file saved: /home/khan/STM32CubeIDE/workspace_1.18.1/application_UART/Debug/application_UART_0xC1DA.khan
 
-4. Flash the code in Microcontroller 
+4. Flash the code in Microcontroller (First restart Microcontroller then run the below command or vice-versa is also possible)
 
     "./upload_firmware_crc_chunk COM_PORT .khan file path"
     eg.

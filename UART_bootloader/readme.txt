@@ -1,3 +1,4 @@
+Note : For the first time bootloader code needs to be flashed through ST-Link/Debugger
 -------------------------------------------------------------------------------------------------------------------------
                                     STEPS FOR COMPILATION
 
@@ -15,7 +16,7 @@
     ✅ CRC (bootloader style) = 0xC1DA
     📦 Output file saved: /home/khan/STM32CubeIDE/workspace_1.18.1/application_UART/Debug/application_UART_0xC1DA.khan
 
-4. Flash the code in Microcontroller 
+4. Flash the code in Microcontroller (First restart Microcontroller then run the below command or vice-versa is also possible)
 
     "./upload_firmware_crc COM_PORT .khan file path"
     eg.
